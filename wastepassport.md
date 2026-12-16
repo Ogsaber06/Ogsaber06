@@ -14,6 +14,10 @@ A ship-waste coordinator can have an outbound weigh ticket and several receiving
 
 **Example:** In a synthetic handover, 120 kg left the ship and receipts covered 80 kg. The agent requested evidence for the remaining 40 kg. After the matching receipt arrived, it reconciled the quantities and prepared the handover for human approval.
 
+## Prototype screenshot
+
+![Synthetic WastePassport demo showing source receipts, agent trace, and human approval](wastepassport-demo.png)
+
 ## Results
 
 | Metric on frozen synthetic holdout | Single-pass rules | WastePassport agent |
